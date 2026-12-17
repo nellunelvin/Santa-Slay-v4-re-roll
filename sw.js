@@ -1,4 +1,4 @@
-const CACHE_NAME = 'santa-slay-v4.5';
+const CACHE_NAME = 'santa-slay-v5.0';
 const CORE_ASSETS = [
   './',
   './index.html',
